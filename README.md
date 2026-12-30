@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Esse é um projeto feito só com HTML e CSS. Fiz ele em 2024, acompanhando o vídeo [**Login Form in HTML & CSS**](https://www.youtube.com/watch?v=hlwlM4a5rxg), do canal **Codehal**.
+Esse é um mini projeto de estudo que fiz em 2024 só com HTML e CSS.
 
 É só a parte visual: o formulário não está ligado a nenhum servidor, então não cria conta nem faz login de verdade. A ideia é usar a tela como base em outros projetos.
 
@@ -41,9 +41,3 @@ Esse é um projeto feito só com HTML e CSS. Fiz ele em 2024, acompanhando o ví
 - Colocar um ícone dentro do campo usando `position: absolute`
 - Mudar a cor do texto de exemplo com `::placeholder` e a do checkbox com `accent-color`
 - Deixar um campo obrigatório com `required`, sem precisar de JavaScript
-
-## 🙏 Créditos
-
-Esse é um projeto de estudo feito acompanhando o [vídeo](https://www.youtube.com/watch?v=hlwlM4a5rxg) do **Codehal** no YouTube, de onde veio o layout.
-
-Os ícones são do [Boxicons](https://boxicons.com/) e a fonte Poppins é do [Google Fonts](https://fonts.google.com/specimen/Poppins).
